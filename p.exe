@@ -1,0 +1,10 @@
+import random
+
+symbols = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+length = int(input("Выберите длину пароля"))
+password = ""
+
+for _ in range(length):
+    password += random.choice(symbols)
+
+print("Сгенерированный пароль:", password)
